@@ -1,0 +1,15 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Apa itu abstract class dan mengapa dibutuhkan?
+2. Apa perbedaan abstract class dengan class biasa?
+3. Mengapa subclass wajib mengimplementasikan abstract method?
+4. Kenapa abstract method dibiarkan tanpa isi?
+5. Bagaimana polimorfisme bekerja ketika referensi bertipe abstract class menunjuk objek subclass?
+
+Jawaban:
+1. Abstract class adalah cetak biru yang memuat state/perilaku dasar sekaligus method abstrak; kita membutuhkannya untuk memaksa pola umum sambil membiarkan detail khusus diisi masing-masing turunan.
+2. Abstract class tidak bisa diinstansiasi dan dapat menyimpan method abstrak, sementara class biasa bisa langsung dibuat objeknya dan semua method-nya memiliki implementasi.
+3. Karena abstract method tidak punya implementasi, subclass wajib menyediakan agar objek konkret memiliki perilaku nyata sesuai kontrak yang ditentukan parent.
+4. Abstract method dibiarkan tanpa isi supaya memaksa subclass menentukan sendiri cara kerjanya; jika diisi maka tidak lagi abstrak dan mengaburkan tujuan kontrak.
+5. Referensi bertipe abstract class dapat menunjuk objek subclass mana pun; saat method dipanggil JVM memilih implementasi override milik subclass sehingga perilaku tetap spesifik meski diakses lewat tipe abstrak.

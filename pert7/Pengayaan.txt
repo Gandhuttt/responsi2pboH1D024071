@@ -1,0 +1,15 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Apa perbedaan interface dengan class biasa?
+2. Mengapa interface dibiarkan tanpa implementasi?
+3. Apa fungsi keyword implements?
+4. Bisakah satu class mengimplementasikan banyak interface? Beri contoh singkat.
+5. Apa yang terjadi jika class tidak mengimplementasikan semua method interface?
+
+Jawaban:
+1. Interface hanya berisi kontrak perilaku tanpa state/implementasi (kecuali default/static), sedangkan class biasa membawa atribut dan implementasi lengkap.
+2. Interface dibiarkan tanpa implementasi agar menjadi kontrak murni yang dapat diisi beragam class sesuai kebutuhan tanpa terikat detail tertentu.
+3. Keyword implements menyatakan bahwa sebuah class setuju memenuhi seluruh kontrak method yang didefinisikan interface.
+4. Ya, class bisa mengimplementasikan banyak interface untuk menggabungkan beberapa kontrak; contoh class Smartphone mengimplementasikan interface Kamera dan PemutarMusik sekaligus.
+5. Class tersebut harus dideklarasikan abstract atau akan error kompilasi karena kontrak interface belum dipenuhi.

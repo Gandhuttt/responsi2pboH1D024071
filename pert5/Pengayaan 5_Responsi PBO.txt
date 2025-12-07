@@ -1,0 +1,14 @@
+SOAL PENGAYAAN (Refleksi Polimorfisme)
+Jawablah pertanyaan berikut:
+1. Apa itu polimorfisme dan bagaimana kaitannya dengan method override?
+2. Kenapa objek mesinMotor dan mesinTraktor bisa dimasukkan ke array bertipe defaultMesin?
+3. Apa perbedaan method override dan method overload?
+4. Manfaat apa yang diberikan polimorfisme pada contoh kode mesin?
+5. Bagaimana Java menentukan implementasi method override mana yang dijalankan saat runtime?
+
+Jawaban:
+1. Polimorfisme adalah kemampuan satu referensi memanggil perilaku berbeda sesuai objek konkretnya; override terjadi ketika subclass mengganti implementasi method parent dengan signature sama sehingga versi subclass yang dijalankan saat runtime.
+2. MesinMotor dan MesinTraktor mewarisi DefaultMesin sehingga dapat diperlakukan sebagai tipe induk, membuat array bertipe DefaultMesin mampu menyimpan objek kedua subclass tersebut.
+3. Override mengganti implementasi method di subclass dengan parameter dan nama identik, sedangkan overload membuat beberapa method bernama sama tetapi parameter berbeda dalam satu class.
+4. Polimorfisme menyederhanakan loop pengolahan data mesin, memungkinkan ekspansi tipe mesin baru tanpa mengubah kode utama, dan mengurangi duplikasi ketika memanggil perilaku umum.
+5. Java memakai dynamic dispatch: JVM memeriksa tipe objek sebenarnya pada runtime untuk memutuskan implementasi override mana yang dipanggil, bukan sekadar tipe referensi.

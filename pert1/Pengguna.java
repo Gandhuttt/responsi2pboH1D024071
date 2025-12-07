@@ -1,0 +1,33 @@
+class Pengguna {
+    // Tuliskan state (variabel) yang diperlukan di sini
+    // Jangan lupa tambahkan konstanta faktorAktivitas
+    int umur;
+    double berat;
+    double tinggiCentimeter;
+    final double faktorAktivitas = 1.2;
+    
+    double hitungBMI() {
+        double tinggiMeter = tinggiCentimeter / 100;
+        return berat / (tinggiMeter * tinggiMeter);
+    }
+
+    void tampilKategori() {
+        double bmi = hitungBMI();
+        if (bmi < 18.5) System.out.println("Kategori: Kurus");
+        else if (bmi < 25) System.out.println("Kategori: Normal");
+        else  System.out.println("Kategori: Obesitas");
+    }
+
+    double hitungKalori() {
+        return berat * faktorAktivitas * 10;
+    }
+
+    void tampilInfo() {
+        System.out.println("Umur: "+umur+" tahun");
+        System.out.println("Berat: "+berat+" kg");
+        System.out.println("Tinggi: "+tinggiCentimeter+" cm");
+        System.out.println("BMI: "+hitungBMI());
+        tampilKategori();
+        System.out.println("Kebutuhan Kalori: "+hitungKalori()+" kal/hari");
+    }
+}

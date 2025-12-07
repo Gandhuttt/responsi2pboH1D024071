@@ -1,0 +1,14 @@
+Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
+
+1. Mengapa interface penting dalam desain perangkat lunak?
+2. Kenapa satu interface bisa memiliki banyak implementasi berbeda?
+3. Apa bedanya extends dan implements?
+4. Untuk apa default method ditambahkan ke interface?
+5. Mengapa class boleh mengimplementasikan multiple interface?
+
+Jawaban:
+1. Interface menyediakan kontrak perilaku yang harus dipenuhi, memastikan class berbeda mengikuti pola aksi yang sama sehingga komponen saling dapat dipertukarkan.
+2. Banyak implementasi dimungkinkan karena interface hanya mendefinisikan apa yang harus dilakukan, bukan bagaimana; ini membuka ruang variasi solusi tanpa mengubah pemakai kontrak.
+3. Extends pada interface atau class berarti mewarisi implementasi/kontrak yang ada, sedangkan implements berarti memenuhi kontrak yang didefinisikan interface tanpa mewarisi implementasi konkret.
+4. Default method diperkenalkan agar interface bisa berevolusi tanpa memaksa semua implementasi lama berubah; kompatibilitas terjaga karena implementasi lama otomatis mendapat perilaku bawaan.
+5. Multiple interface memungkinkan sebuah class menggabungkan beberapa kontrak tanpa mewarisi state ganda, sehingga fleksibel seperti multiple inheritance tetapi tanpa konflik hierarki atau diamond problem.
